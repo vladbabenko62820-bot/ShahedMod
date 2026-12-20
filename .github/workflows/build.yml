@@ -14,6 +14,8 @@ jobs:
         with:
           distribution: temurin
           java-version: '8'
+      - name: Unpack sources
+        run: unzip -o src.zip
       - name: Install Gradle
         run: |
           wget https://services.gradle.org/distributions/gradle-4.10.3-bin.zip -O /tmp/gradle.zip
